@@ -1,0 +1,93 @@
+
+[
+  {
+    "id": 1,
+    "category": "Delivery",
+    "question": "How long does standard delivery take?",
+    "answer": "Standard delivery usually takes 5 to 7 business days from the date the order is confirmed."
+  },
+  {
+    "id": 2,
+    "category": "Delivery",
+    "question": "Do you offer express delivery?",
+    "answer": "Yes, express delivery is available for selected locations. It usually takes 1 to 2 business days."
+  },
+  {
+    "id": 3,
+    "category": "Delivery",
+    "question": "How can I track my order?",
+    "answer": "You can track your order by logging into your account, visiting My Orders, selecting your order, and clicking Track Order."
+  },
+  {
+    "id": 4,
+    "category": "Returns",
+    "question": "What is your return policy?",
+    "answer": "Products can be returned within 7 days of delivery if they are unused, undamaged, and in their original packaging. Some products may be non-returnable."
+  },
+  {
+    "id": 5,
+    "category": "Returns",
+    "question": "How do I return a product?",
+    "answer": "To return a product, log into your account, go to My Orders, select the product, and click Request Return. Follow the instructions to complete the request."
+  },
+  {
+    "id": 6,
+    "category": "Refunds",
+    "question": "How long does a refund take?",
+    "answer": "Refunds are generally processed within 5 to 7 business days after the returned product passes quality inspection."
+  },
+  {
+    "id": 7,
+    "category": "Refunds",
+    "question": "Where will I receive my refund?",
+    "answer": "Refunds are normally credited to the original payment method. For cash on delivery orders, customers can provide their bank account details for the refund."
+  },
+  {
+    "id": 8,
+    "category": "Payments",
+    "question": "What payment methods are accepted?",
+    "answer": "We accept credit cards, debit cards, UPI, net banking, and cash on delivery for eligible orders."
+  },
+  {
+    "id": 9,
+    "category": "Payments",
+    "question": "Is cash on delivery available?",
+    "answer": "Cash on delivery is available for selected products and delivery locations. Availability is displayed during checkout."
+  },
+  {
+    "id": 10,
+    "category": "Cancellation",
+    "question": "Can I cancel my order?",
+    "answer": "Yes, you can cancel your order before it is shipped by visiting My Orders and selecting Cancel Order."
+  },
+  {
+    "id": 11,
+    "category": "Cancellation",
+    "question": "Can I cancel an order after it has been shipped?",
+    "answer": "Orders cannot be cancelled directly after shipment. You may request a return after delivery if the product is eligible."
+  },
+  {
+    "id": 12,
+    "category": "Exchange",
+    "question": "Can I exchange a product?",
+    "answer": "Yes, eligible products can be exchanged within 7 days of delivery, subject to product availability and exchange policy."
+  },
+  {
+    "id": 13,
+    "category": "Account",
+    "question": "How can I change my delivery address?",
+    "answer": "You can change your delivery address from My Orders before the order is shipped. Address changes are not available after shipment."
+  },
+  {
+    "id": 14,
+    "category": "Payments",
+    "question": "What should I do if my payment fails?",
+    "answer": "If your payment fails, check your bank balance and payment details. If money was deducted, wait for the bank reversal process or contact customer support."
+  },
+  {
+    "id": 15,
+    "category": "Customer Support",
+    "question": "How can I contact customer support?",
+    "answer": "You can contact customer support through the Help and Support section of our website or mobile application."
+  }
+]
