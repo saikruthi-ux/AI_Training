@@ -1,4 +1,3 @@
-
 # Online Shopping FAQ Assistant using RAG
 
 ## Project Overview
@@ -28,26 +27,20 @@ The assistant retrieves relevant information from a predefined FAQ dataset and u
 ## Project Structure
 
 ```text
-FAQ_RAG_Assistant/
-│
-├── data/
-│   └── faqs.json
-│
-├── chroma_db/
-│
-├── src/
-│   ├── create_database.py
-│   ├── retrieve.py
-│   ├── chatbot.py
-│   └── test_groq.py
-│
-├── notebooks/
-│   └── AI_Assignment.ipynb
-│
-├── .env
+ai-training/
+├── day-01/
+│   ├── assignment.ipynb
+│   ├── data/
+│   │   └── faqs.json
+│   ├── src/
+│   │   ├── chatbot.py
+│   │   ├── create_database.py
+│   │   ├── retrieve.py
+│   │   └── test_groq.py
+│   ├── requirements.txt
+│   └── README.md
 ├── .gitignore
-├── requirements.txt
-└── README.md
+└── .venv/              # Local environment; not uploaded to GitHub
 ```
 
 ## How the Application Works
